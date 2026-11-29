@@ -1,0 +1,17 @@
+{
+  "name": "packrelay-genlayer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "deploy": "node deploy/studionet.mjs submit",
+    "verify:live": "node deploy/studionet.mjs verify",
+    "simulate:live": "node deploy/simulate.mjs"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.0"
+  }
+}

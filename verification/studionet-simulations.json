@@ -1,0 +1,86 @@
+{
+  "network": "studionet",
+  "address": "0x69ED50cCaF7921E8c11466ece872B462efb25A39",
+  "mode": "rpc_simulation",
+  "cases": {
+    "open_order": {
+      "method": "open_order",
+      "before": {
+        "deliveries": 0,
+        "lots": 0,
+        "orders": 0,
+        "reservations": 0,
+        "reviews": 0
+      },
+      "returned": 0,
+      "after": {
+        "deliveries": 0,
+        "lots": 0,
+        "orders": 0,
+        "reservations": 0,
+        "reviews": 0
+      },
+      "status": "PASS"
+    },
+    "qualified_lot": {
+      "method": "preview",
+      "before": {
+        "deliveries": 0,
+        "lots": 0,
+        "orders": 0,
+        "reservations": 0,
+        "reviews": 0
+      },
+      "returned": "{\"checks\":[{\"decision\":\"MET\",\"line\":0},{\"decision\":\"MET\",\"line\":1}],\"numeric_failures\":[],\"qualified\":true}",
+      "after": {
+        "deliveries": 0,
+        "lots": 0,
+        "orders": 0,
+        "reservations": 0,
+        "reviews": 0
+      },
+      "status": "PASS"
+    },
+    "contradictory_lot": {
+      "method": "preview",
+      "before": {
+        "deliveries": 0,
+        "lots": 0,
+        "orders": 0,
+        "reservations": 0,
+        "reviews": 0
+      },
+      "returned": "{\"checks\":[{\"decision\":\"CONFLICT\",\"line\":0},{\"decision\":\"MET\",\"line\":1}],\"numeric_failures\":[],\"qualified\":false}",
+      "after": {
+        "deliveries": 0,
+        "lots": 0,
+        "orders": 0,
+        "reservations": 0,
+        "reviews": 0
+      },
+      "status": "PASS"
+    },
+    "oversize_lot": {
+      "method": "preview",
+      "before": {
+        "deliveries": 0,
+        "lots": 0,
+        "orders": 0,
+        "reservations": 0,
+        "reviews": 0
+      },
+      "returned": "{\"checks\":[],\"numeric_failures\":[\"length\"],\"qualified\":false}",
+      "after": {
+        "deliveries": 0,
+        "lots": 0,
+        "orders": 0,
+        "reservations": 0,
+        "reviews": 0
+      },
+      "status": "PASS"
+    }
+  },
+  "checked_at": "2026-11-29T04:18:45.548Z",
+  "passed": 4,
+  "total": 4
+}

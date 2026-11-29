@@ -1,0 +1,267 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "close_order": {
+      "params": [
+        [
+          "order_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "count": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "counts": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_delivery": {
+      "params": [
+        [
+          "delivery_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_lot": {
+      "params": [
+        [
+          "lot_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_order": {
+      "params": [
+        [
+          "order_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_reservation": {
+      "params": [
+        [
+          "reservation_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_review": {
+      "params": [
+        [
+          "review_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "list_lot": {
+      "params": [
+        [
+          "lot_ref",
+          "string"
+        ],
+        [
+          "listed_packs",
+          "int"
+        ],
+        [
+          "lot_spec_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "open_order": {
+      "params": [
+        [
+          "order_ref",
+          "string"
+        ],
+        [
+          "requested_packs",
+          "int"
+        ],
+        [
+          "order_spec_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "preview": {
+      "params": [
+        [
+          "order_spec_json",
+          "string"
+        ],
+        [
+          "lot_spec_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "receive": {
+      "params": [
+        [
+          "delivery_id",
+          "int"
+        ],
+        [
+          "accepted_packs",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "release_unshipped": {
+      "params": [
+        [
+          "reservation_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "report_dispatch": {
+      "params": [
+        [
+          "reservation_id",
+          "int"
+        ],
+        [
+          "dispatch_ref",
+          "string"
+        ],
+        [
+          "shipped_packs",
+          "int"
+        ],
+        [
+          "proof_sha256",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "reserve": {
+      "params": [
+        [
+          "review_id",
+          "int"
+        ],
+        [
+          "reservation_ref",
+          "string"
+        ],
+        [
+          "packs",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "retire_lot": {
+      "params": [
+        [
+          "lot_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "review_lot": {
+      "params": [
+        [
+          "order_id",
+          "int"
+        ],
+        [
+          "lot_id",
+          "int"
+        ],
+        [
+          "expected_revision",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "revise_order": {
+      "params": [
+        [
+          "order_id",
+          "int"
+        ],
+        [
+          "expected_revision",
+          "int"
+        ],
+        [
+          "order_spec_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    }
+  }
+}

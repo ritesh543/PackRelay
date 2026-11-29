@@ -1,0 +1,61 @@
+{
+  "order": {
+    "inner_mm": {
+      "length": [
+        295,
+        305
+      ],
+      "width": [
+        195,
+        205
+      ],
+      "height": [
+        98,
+        102
+      ]
+    },
+    "units_per_pack": 10,
+    "requirements": [
+      "Plain exterior without preprinted branding.",
+      "Folds flat by hand."
+    ]
+  },
+  "qualified_lot": {
+    "inner_mm": {
+      "length": 300,
+      "width": 200,
+      "height": 100
+    },
+    "units_per_pack": 10,
+    "evidence": [
+      "Plain exterior without preprinted branding.",
+      "Folds flat by hand."
+    ]
+  },
+  "conflicting_lot": {
+    "inner_mm": {
+      "length": 300,
+      "width": 200,
+      "height": 100
+    },
+    "units_per_pack": 10,
+    "evidence": [
+      "All exterior panels have a preprinted company logo.",
+      "Folds flat by hand."
+    ]
+  },
+  "oversize_lot": {
+    "inner_mm": {
+      "length": 320,
+      "width": 200,
+      "height": 100
+    },
+    "units_per_pack": 10,
+    "evidence": [
+      "Plain exterior without preprinted branding.",
+      "Folds flat by hand."
+    ]
+  },
+  "order_ref": "demo-order-12",
+  "requested_packs": 12
+}

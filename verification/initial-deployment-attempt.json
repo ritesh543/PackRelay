@@ -1,0 +1,7 @@
+{
+  "transaction_hash": "0x19b07c3960308011752f87a786f720c26e4e7d91dddf0c3f08d61cca2236623e",
+  "receipt_status": "0x0",
+  "revert_reason": "FeesDistributionMissing",
+  "contract_address": null,
+  "log_count": 0
+}

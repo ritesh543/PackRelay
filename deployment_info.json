@@ -1,0 +1,30 @@
+{
+  "network": "studionet",
+  "chain_id": 61999,
+  "rpc_url": "https://studio.genlayer.com/api",
+  "explorer": "https://explorer-studio.genlayer.com",
+  "deployer": "0x9899e774cFac45760B9386c97222431224D88306",
+  "deployments": {
+    "PackRelay": {
+      "file": "contracts/pack_relay.py",
+      "constructor_args": [],
+      "source_sha256": "fcb9e9c45df1dd10b169c82145c2f4c8f62f7883f1f11c4af710864ea56ec5f0",
+      "fee_deposit_wei": "315408000002588",
+      "status": "FINALIZED",
+      "transaction_hash": "0x2fbc6d48aa0e5a690f75ff1097248545e822d1c2007f9057be6cdfe41d78c901",
+      "submitted_at": "2026-11-29T04:15:56.448Z",
+      "transaction_url": "https://explorer-studio.genlayer.com/tx/0x2fbc6d48aa0e5a690f75ff1097248545e822d1c2007f9057be6cdfe41d78c901",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE",
+      "agreeing_validators": 3,
+      "configured_validators": 5,
+      "first_verified_count": 0,
+      "latest_verified_count": 0,
+      "address": "0x69ED50cCaF7921E8c11466ece872B462efb25A39",
+      "explorer_url": "https://explorer-studio.genlayer.com/address/0x69ED50cCaF7921E8c11466ece872B462efb25A39",
+      "source_verified": true
+    }
+  },
+  "project": "PackRelay",
+  "verified_at": "2026-11-29T04:17:35+00:00"
+}
